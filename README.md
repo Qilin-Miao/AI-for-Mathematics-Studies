@@ -1,6 +1,6 @@
 # AI for Mathematics
 
-**Qixin Miao** · [ORCID](https://orcid.org/0009-0003-8664-632X) · [GitHub profile](https://github.com/Qilin-Miao)
+**Qilin Miao** · [GitHub profile](https://github.com/Qilin-Miao)
 
 This collection presents AI-assisted proofs in elementary number theory. Each project includes a mathematical note, Lean 4 source, executable Python examples and local verification records.
 
