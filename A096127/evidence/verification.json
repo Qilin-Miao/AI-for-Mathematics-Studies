@@ -1,0 +1,118 @@
+{
+  "proof": "proofs/oeis-a096127.lean",
+  "proof_sha256": "9716bf09eda840ad0ed05973bdcd00f1f9e86cf4e927f81554e191722a505d37",
+  "statement": "statements/oeis-a096127.lean",
+  "statement_sha256": "614d1f1170dab713381a531a5918d355cb7475056c36fa6684729cbc400f58a1",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "open_math_agents_commit": "d57003722e57f0690e4d3c7b8617b71f323bbe94",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "target": "OMA.S_oeis_a096127.main",
+  "theorem": "OMA.solution",
+  "verdict": "accepted",
+  "type": "proof",
+  "polarity": "proof",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker_exit_status": 0,
+  "direct_audit": {
+    "A096127.geometric_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.superadditive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.copies": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.multiple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.quotient": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.small": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.scale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.mixed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.sharp_scale": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.tight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.exact_of_tight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.prime_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.characterization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.twice_prime_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.sharp_beyond": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A096127.cubic": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OMA.solution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

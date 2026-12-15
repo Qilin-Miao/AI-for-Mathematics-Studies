@@ -1,0 +1,16 @@
+{
+  "entry": "OEIS A002742",
+  "archival_version": "1.0.0",
+  "creator": {
+    "name": "Qixin Miao",
+    "orcid": "https://orcid.org/0009-0003-8664-632X"
+  },
+  "public_github_account": "Qilin-Miao",
+  "public_comment_url": "https://github.com/lefttosolve2/open-math-agents/pull/10105#issuecomment-7620730998",
+  "public_attachment_url": "https://github.com/user-attachments/files/36217380/oeis-a002742.lean.txt",
+  "public_attachment_size_bytes": 8166,
+  "proof_file": "proofs/oeis-a002742.lean",
+  "proof_sha256": "9b22a1d8fc22d6ecdc544722113b3f530ed27a74cc36cce0dbcfe8f0b1d52a45",
+  "archive_source_matches_public_attachment_byte_for_byte": true,
+  "prior_solution_url": "https://github.com/lefttosolve2/open-math-agents/pull/10105"
+}

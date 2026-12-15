@@ -1,0 +1,21 @@
+{
+  "proof": "proofs/oeis-a002742.lean",
+  "proof_sha256": "9b22a1d8fc22d6ecdc544722113b3f530ed27a74cc36cce0dbcfe8f0b1d52a45",
+  "statement": "statements/oeis-a002742.lean",
+  "statement_sha256": "811acf1a4127778b50126378411106882acc42cc0fd8c1a2190f5f675d294ae7",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "open_math_agents_commit": "d57003722e57f0690e4d3c7b8617b71f323bbe94",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "target": "OMA.S_oeis_a002742.main",
+  "theorem": "OMA.solution",
+  "verdict": "accepted",
+  "type": "proof",
+  "polarity": "proof",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker_exit_status": 0
+}

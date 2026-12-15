@@ -1,0 +1,75 @@
+{
+  "domains": {
+    "n": [
+      2,
+      500
+    ],
+    "r": [
+      2,
+      8
+    ]
+  },
+  "valuation_checks": 3493,
+  "prime_power_cases": 798,
+  "non_prime_power_equality_cases": 1009,
+  "direct_factorial_checks": 45,
+  "sharp_family_valuation_checks": 42,
+  "discrepancies": 0,
+  "examples": [
+    {
+      "n": 6,
+      "r": 3,
+      "prime_power": false,
+      "maximum": 52,
+      "lower_bound": 52,
+      "excess": 0,
+      "limiting_prime": 5,
+      "numerator_valuation": 52,
+      "denominator_valuation": 1
+    },
+    {
+      "n": 8,
+      "r": 3,
+      "prime_power": true,
+      "maximum": 73,
+      "lower_bound": 73,
+      "excess": 0,
+      "limiting_prime": 2,
+      "numerator_valuation": 511,
+      "denominator_valuation": 7
+    },
+    {
+      "n": 15,
+      "r": 3,
+      "prime_power": false,
+      "maximum": 279,
+      "lower_bound": 259,
+      "excess": 20,
+      "limiting_prime": 13,
+      "numerator_valuation": 279,
+      "denominator_valuation": 1
+    },
+    {
+      "n": 22,
+      "r": 3,
+      "prime_power": false,
+      "maximum": 532,
+      "lower_bound": 532,
+      "excess": 0,
+      "limiting_prime": 11,
+      "numerator_valuation": 1064,
+      "denominator_valuation": 2
+    },
+    {
+      "n": 30,
+      "r": 3,
+      "prime_power": false,
+      "maximum": 964,
+      "lower_bound": 964,
+      "excess": 0,
+      "limiting_prime": 3,
+      "numerator_valuation": 13498,
+      "denominator_valuation": 14
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "a_1_through_a_8": [
+    2,
+    -6,
+    24,
+    -80,
+    450,
+    -2142,
+    17696,
+    -112464
+  ],
+  "coefficient_comparisons": 91,
+  "coefficient_mismatches": 0,
+  "starts": [
+    0,
+    60
+  ],
+  "shifts": [
+    1,
+    30
+  ],
+  "congruence_checks": 1830,
+  "congruence_failures": 0
+}

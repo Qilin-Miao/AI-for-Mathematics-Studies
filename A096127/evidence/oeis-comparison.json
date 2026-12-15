@@ -1,0 +1,8 @@
+{
+  "source": "https://oeis.org/A096127/b096127.txt",
+  "sha256": "389cacaa273a26470c491c5c222f5a564d78de94914e97a07272ce0bdf65c771",
+  "n_min": 2,
+  "n_max": 5000,
+  "comparisons": 4999,
+  "missing_or_different": []
+}

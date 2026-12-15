@@ -1,0 +1,3 @@
+'A002742Blocks.evenTerm_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A002742Blocks.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
