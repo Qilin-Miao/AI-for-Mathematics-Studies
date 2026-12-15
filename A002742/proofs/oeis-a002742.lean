@@ -4,7 +4,6 @@ import OMAStatements.S_oeis_a002742
 # Congruences for the logarithmic numbers via consecutive-product blocks
 
 Proof development and formalization for the AI for Math collection.
-Credit: @Miao-Leon-QX (Qixin Miao, ORCID 0009-0003-8664-632X), with Codex assistance.
 -/
 
 namespace A002742Blocks
