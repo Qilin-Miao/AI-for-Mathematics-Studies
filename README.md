@@ -20,6 +20,7 @@ The project checker verifies the original statements locally. For A096127, the r
 ## Public discussions
 
 - [A002742 · Logarithmic number congruences](https://github.com/lefttosolve2/open-math-agents/pull/10105#issuecomment-7620730998)
+- [A096127 · Sharp bounds for powers] (https://github.com/lefttosolve2/open-math-agents/pull/9260#issuecomment-7738096243)
 
 ## Acknowledgments
 
