@@ -1,2 +1,26 @@
-# AI-for-Mathematics-Studies
-AI-assisted number theory with Lean 4 proofs, mathematical notes and reproducible Python examples.
+# AI for Mathematics
+
+**Qixin Miao** · [ORCID](https://orcid.org/0009-0003-8664-632X) · [GitHub profile](https://github.com/Qilin-Miao)
+
+This collection presents AI-assisted proofs in elementary number theory. Each project includes a mathematical note, Lean 4 source, executable Python examples and local verification records.
+
+## Projects
+
+| OEIS | Contribution | Result | Files |
+| --- | --- | --- | --- |
+| [A002742](A002742/) | `Alternative Proof` | Congruences for logarithmic numbers via products of consecutive integers | [Lean](A002742/proofs/oeis-a002742.lean) · [Note](A002742/docs/A002742_Technical_Note.pdf) |
+| [A096127](A096127/) | `Generalization` | Sharp bounds for powers of $n!$ dividing $(n^r)!$ in every degree $r\ge 2$ | [Lean](A096127/proofs/A096127Mathlib.lean) · [Note](A096127/docs/A096127_Technical_Note.pdf) |
+
+## Reproducing the results
+
+Open a project folder and follow its README. Run `python3 examples.py` for exact numerical checks and `python3 verify_lean.py` to reproduce the pinned project check. The scripts use Python 3.10 or later. The formal proofs use Lean 4.33.1.
+
+The project checker verifies the original statements locally. For A096127, the results in arbitrary degree also compile independently in [Mathlib](A096127/proofs/A096127Mathlib.lean). The [axiom report](A096127/evidence/mathlib-only-axioms.txt) covers all 18 mathematical declarations.
+
+## Public discussions
+
+- [A002742 · Logarithmic number congruences](https://github.com/lefttosolve2/open-math-agents/pull/10105#issuecomment-7620730998)
+
+## Acknowledgments
+
+The mathematical notes identify the earlier results and their authors. OpenAI Codex assisted with the derivations, formalizations and computational checks.
