@@ -24,7 +24,7 @@ For A156870 the [Mathlib-only formalization](A156870/proofs/A156870Mathlib.lean)
 
 - [A002742 · Logarithmic number congruences](https://github.com/lefttosolve2/open-math-agents/pull/10105#issuecomment-7620730998)
 - [A096127 · Sharp factorial divisibility bounds](https://github.com/lefttosolve2/open-math-agents/pull/9260#issuecomment-7738096243)
-- - [A156870 · Sharp stabilization of backward differences](https://github.com/lefttosolve2/open-math-agents/pull/30221#issuecomment-7774931206)
+- [A156870 · Sharp stabilization of backward differences](https://github.com/lefttosolve2/open-math-agents/pull/30221#issuecomment-7774931206)
 ## Acknowledgments
 
 The mathematical notes identify the earlier results and their authors. OpenAI Codex assisted with the derivations, formalizations and computational checks.
