@@ -1,7 +1,7 @@
 # An Alternative Proof of the Logarithmic Number Congruences in OEIS A002742
 
 **A decomposition into products of consecutive integers, formalized in Lean 4**  
-Qixin Miao, [ORCID 0009-0003-8664-632X](https://orcid.org/0009-0003-8664-632X)
+Qilin Miao
 
 ## Abstract
 
@@ -83,7 +83,7 @@ For instance, $a_1=2$, $a_3=24$, and $a_4=-80$. The cases $(n,d)=(1,2)$ and $(1,
 | `A002742Blocks.shift` | The signed shift relation expressed as an equality with an integer witness. |
 | `OMA.solution` | Both clauses of the exact platform target `OMA.S_oeis_a002742.main`. |
 
-The official project checker, run locally with Lean 4.33.1 and pinned Mathlib, returned `accepted` with type `proof`. The target guard confirmed the original statement, and the audit reported only `propext`, `Classical.choice`, and `Quot.sound` as dependencies of `OMA.solution`. The archive contains the checker verdict, the axiom reports, and the source and environment identifiers. The proof file agrees byte for byte with the publicly posted Lean attachment \[3, 4\].
+The official project checker, run locally with Lean 4.33.1 and pinned Mathlib, returned `accepted` with type `proof`. The target guard confirmed the original statement, and the audit reported only `propext`, `Classical.choice`, and `Quot.sound` as dependencies of `OMA.solution`. The archive contains the checker verdict, the axiom reports, and the source and environment identifiers. The mathematical declarations agree with the earlier attachment. This edition updates its author line \[3, 4\].
 
 From the archive root, `python3 examples.py` reproduces the numerical checks. After installing the tools listed in `README.md`, `python3 verify_lean.py` retrieves the pinned checker and dependencies and verifies the exact target. Both commands can be run on the source distribution.
 

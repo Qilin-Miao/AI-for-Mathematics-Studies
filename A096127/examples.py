@@ -1,3 +1,4 @@
+# Author: Qilin Miao
 """Exact factorial divisibility by prime valuations. Python 3.10+, standard library only."""
 
 import argparse

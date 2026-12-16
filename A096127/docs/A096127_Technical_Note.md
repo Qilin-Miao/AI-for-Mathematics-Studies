@@ -1,6 +1,6 @@
 # Sharp bounds for powers of n! dividing (nʳ)!
 
-Qixin Miao · [ORCID 0009-0003-8664-632X](https://orcid.org/0009-0003-8664-632X) · OEIS A096127 · Version 1.0.0
+Qilin Miao · OEIS A096127 · Version 1.0.0
 
 ## 1. The question and the result
 

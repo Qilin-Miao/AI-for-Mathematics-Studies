@@ -1,3 +1,4 @@
+# Author: Qilin Miao
 """Rebuild the Lean proof with the pinned Left to Solve checker (macOS/Linux)."""
 
 import argparse
@@ -52,7 +53,7 @@ def checkout(path, url, revision, files=()):
         raise ValueError(f"Unexpected revision at {path}. Use a fresh --work-dir.")
 
 
-def verify(work):
+def verify(work, cached=False):
     oma = work / "open-math-agents"
     fc = work / "formal-conjectures"
     checkout(oma, "https://github.com/lefttosolve2/open-math-agents.git", OMA_COMMIT, OMA_FILES)
@@ -64,7 +65,8 @@ def verify(work):
     version = run(["lean", "--version"], fc, capture=True)
     if "version 4.33.1," not in version:
         raise ValueError(f"Expected Lean 4.33.1, found {version}")
-    run(["lake", "exe", "cache", "get", "Mathlib"], fc)
+    if not cached:
+        run(["lake", "exe", "cache", "get", "Mathlib"], fc)
     packages = json.loads((fc / "lake-manifest.json").read_text())["packages"]
     for pkg in packages:
         actual = run(["git", "rev-parse", "HEAD"], fc / ".lake/packages" / pkg["name"], capture=True)
@@ -120,6 +122,7 @@ def verify(work):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--work-dir", type=Path, default=ROOT / ".lean-check")
+    parser.add_argument("--cached", action="store_true", help="Reuse an existing pinned Mathlib build cache.")
     args = parser.parse_args()
     missing = [name for name in ("git", "lean", "lake", "bash", "timeout") if not shutil.which(name)]
     if missing:
@@ -128,7 +131,7 @@ def main():
     work.mkdir(parents=True, exist_ok=True)
     with (work / "verify.lock").open("a") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
-        verify(work)
+        verify(work,args.cached)
 
 
 if __name__ == "__main__":

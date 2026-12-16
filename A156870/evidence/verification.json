@@ -1,0 +1,182 @@
+{
+  "proof": "proofs/oeis-a156870.lean",
+  "proof_sha256": "2ccd13493fc76ba5f0371557983cfc06e5ac0e6182ebb891e8da6a32465f523f",
+  "statement": "statements/oeis-a156870.lean",
+  "statement_sha256": "a40234e20d2f07474749d4415ab4ace9fb4127e1d12447ea6ab319b2007e6d04",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "open_math_agents_commit": "66409c5c29f2e36244499da6889d72dce434b507",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "target": "OMA.S_oeis_a156870.main",
+  "theorem": "OMA.solution",
+  "verdict": "accepted",
+  "type": "proof",
+  "polarity": "proof",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker_exit_status": 0,
+  "direct_audit": {
+    "ReciprocalGaps.mass_cons": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.mass_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.finite_family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.feasible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.pad_mem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.pad_full": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.step_embedding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.pad_injective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.step_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.step_equal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.step_strict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.step_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.split_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.telescope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.gap_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.layer_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.gap_at_least": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.layer_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.layer_stable": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.layer_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.jump_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.layer_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.gap_plateau": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.gap_transition": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.gap_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.negative_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.peel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.three_terms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ReciprocalGaps.gap_two": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OMA.solution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

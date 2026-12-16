@@ -4,8 +4,7 @@ title: "An Alternative Proof of the Logarithmic Number Congruences in OEIS A0027
 type: software
 version: 1.0.0
 authors:
-  - given-names: Qixin
+  - given-names: Qilin
     family-names: Miao
-    orcid: "https://orcid.org/0009-0003-8664-632X"
 url: "https://github.com/lefttosolve2/open-math-agents/pull/10105#issuecomment-7620730998"
 keywords: ["OEIS A002742", "Lean 4", "formal verification", "integer congruences", "falling factorials", "Python"]

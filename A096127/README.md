@@ -1,6 +1,6 @@
 # A096127 · Sharp bounds for factorial divisibility
 
-Qixin Miao · [ORCID](https://orcid.org/0009-0003-8664-632X) · Generalization · Lean 4.33.1
+Qilin Miao · Generalization · Lean 4.33.1
 
 How many copies of $n!$ divide $(n^r)!$? For $n,r\ge2$, let $K_r(n)$ denote the largest admissible exponent. [OEIS A096127](https://oeis.org/A096127) asks about $r=2$. The following thresholds hold in every degree.
 

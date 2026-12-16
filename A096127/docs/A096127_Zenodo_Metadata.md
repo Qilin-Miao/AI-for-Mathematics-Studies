@@ -4,8 +4,7 @@
 |---|---|
 | Title | Sharp Bounds for Powers of n! Dividing (n^r)! |
 | Resource type | Software |
-| Creator | Miao, Qixin |
-| ORCID | https://orcid.org/0009-0003-8664-632X |
+| Creator | Miao, Qilin |
 | Version | 1.0.0 |
 | Language | English |
 | Keywords | factorial divisibility, prime powers, valuations, OEIS A096127, Lean 4, Mathlib, AI-assisted mathematics |

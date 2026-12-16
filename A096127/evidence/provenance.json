@@ -1,0 +1,8 @@
+{
+  "OEIS": "A096127",
+  "github_author": "Qilin Miao",
+  "account": "Qilin-Miao",
+  "public_discussion": "https://github.com/lefttosolve2/open-math-agents/pull/9260#issuecomment-7738096243",
+  "revision": "Updated author lines in the Lean sources. The formal declarations are unchanged. The checksums and verification evidence refer to the copies in this folder.",
+  "project_source_sha256": "c5507358d8f0ecea7f0b4343752ba8ede18c014f6793b2acbc71383f1f1a3dfd"
+}

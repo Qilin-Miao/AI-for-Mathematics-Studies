@@ -1,3 +1,4 @@
+# Author: Qilin Miao
 """Rebuild the A096127 proof and audit the power-index theorems on macOS or Linux."""
 
 import argparse

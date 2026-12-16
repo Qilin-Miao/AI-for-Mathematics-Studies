@@ -1,6 +1,6 @@
 {
   "proof": "proofs/oeis-a096127.lean",
-  "proof_sha256": "9716bf09eda840ad0ed05973bdcd00f1f9e86cf4e927f81554e191722a505d37",
+  "proof_sha256": "c5507358d8f0ecea7f0b4343752ba8ede18c014f6793b2acbc71383f1f1a3dfd",
   "statement": "statements/oeis-a096127.lean",
   "statement_sha256": "614d1f1170dab713381a531a5918d355cb7475056c36fa6684729cbc400f58a1",
   "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",

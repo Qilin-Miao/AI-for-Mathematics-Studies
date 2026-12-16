@@ -3,7 +3,8 @@ import OMAStatements.S_oeis_a002742
 /-!
 # Congruences for the logarithmic numbers via consecutive-product blocks
 
-Proof development and formalization for the AI for Math collection.
+Author: Qilin Miao
+OpenAI Codex assisted with the proof and its formalization.
 -/
 
 namespace A002742Blocks

@@ -1,1 +1,1 @@
-check times: lint=0.40 prepare=0.23 stage=0.89 build=7.32 lean=61.24 audit=0.10 total=70.17
+check times: lint=0.95 prepare=0.20 stage=1.06 build=7.27 lean=14.16 audit=0.21 total=23.85

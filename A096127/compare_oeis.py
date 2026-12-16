@@ -1,3 +1,4 @@
+# Author: Qilin Miao
 """Compare with an independently downloaded OEIS b-file, supplied as a local path."""
 from argparse import ArgumentParser
 from hashlib import sha256

@@ -1,3 +1,4 @@
+# Author: Qilin Miao
 """Reproduce OEIS A002742 terms and check the signed congruence on a finite range."""
 
 from fractions import Fraction

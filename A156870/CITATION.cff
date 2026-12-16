@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version of the formalization and notes that you used."
+title: "Sharp Stabilization of Backward Differences in the Reciprocal-Sum Triangle"
+type: software
+authors:
+  - family-names: Miao
+    given-names: Qilin
+version: 1.0.0
+keywords: ["OEIS A156869", "OEIS A156870", "unit fractions", "stabilization", "Lean 4", "Mathlib", "enumeration"]

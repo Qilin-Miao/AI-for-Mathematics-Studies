@@ -1,6 +1,6 @@
 # An Alternative Proof of the Logarithmic Number Congruences in OEIS A002742
 
-Qixin Miao, [ORCID 0009-0003-8664-632X](https://orcid.org/0009-0003-8664-632X)  
+Qilin Miao  
 AI for Math, archival version 1.0.0
 
 The archive contains a consecutive-integer product proof of the two congruences for OEIS A002742, its Lean 4 formalization, and exact-arithmetic computations. The [technical note](docs/A002742_Technical_Note.pdf) develops the coefficient formula and modular argument and compares them with the recorded proof by KoaOkano. The [deposit metadata](docs/A002742_Zenodo_Metadata.md) gives the title, description, author identifiers, and related links for the Zenodo record.
@@ -43,6 +43,7 @@ export PATH="$(brew --prefix bash)/bin:$(brew --prefix coreutils)/libexec/gnubin
 From the extracted archive directory, run the following command.
 
 ```bash
+elan toolchain install leanprover/lean4:v4.33.1
 python3 verify_lean.py
 ```
 
@@ -50,6 +51,6 @@ The script prints the location of its evidence directory under `.lean-check/`. T
 
 ## Provenance and attribution
 
-The original problem and earlier proof are credited in the technical note. The included alternative proof is byte-identical to the public text attachment posted by Qixin Miao under `Qilin-Miao`. The source header records the contributor handle used when the Lean file was prepared. ORCID identifies the creator of the archive. [OEIS entry](https://oeis.org/A002742) · [Left to Solve record](https://lefttosolve.com/p/oeis-a002742) · [Public posting](https://github.com/lefttosolve2/open-math-agents/pull/10105#issuecomment-7620730998)
+The original problem and earlier proof are credited in the technical note. The public discussion identifies the account that posted the proof. This edition updates the author line without changing the mathematical declarations. [OEIS entry](https://oeis.org/A002742) · [Left to Solve record](https://lefttosolve.com/p/oeis-a002742) · [Public posting](https://github.com/lefttosolve2/open-math-agents/pull/10105#issuecomment-7620730998)
 
-For citation, use the published Zenodo record and the metadata in `CITATION.cff`. OpenAI Codex assisted with the derivation and formalization.
+For citation, use the metadata in `CITATION.cff`. OpenAI Codex assisted with the derivation and formalization.

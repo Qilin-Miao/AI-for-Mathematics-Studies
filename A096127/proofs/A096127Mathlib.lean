@@ -5,6 +5,9 @@ import Mathlib.Tactic
 /-!
 # Factorial divisibility at arbitrary power indices
 
+Author: Qilin Miao
+OpenAI Codex assisted with the proof and its formalization.
+
 The square-index question of Murthy is OEIS A096127. The proof in
 open-math-agents PR 9260 uses a digit-sum product bound. Here a recursion
 on the quotient by p gives a scaling inequality for arbitrary multipliers.

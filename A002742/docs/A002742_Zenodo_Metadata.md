@@ -5,9 +5,8 @@
 | Resource type | Software |
 | Title | An Alternative Proof of the Logarithmic Number Congruences in OEIS A002742 |
 | Creator type | Person |
-| Given names | Qixin |
+| Given names | Qilin |
 | Family name | Miao |
-| ORCID | [0009-0003-8664-632X](https://orcid.org/0009-0003-8664-632X) |
 | Version | 1.0.0 |
 | Language | English |
 | Keywords | OEIS A002742, logarithmic numbers, integer congruences, falling factorials, Lean 4, formal verification, Python, AI-assisted mathematics |
@@ -31,10 +30,10 @@ Use the identifier scheme **URL** and the relation **References** for the follow
 |---|---|
 | The sequence and Bala's original congruences | [OEIS A002742](https://oeis.org/A002742) |
 | The earlier Lean proof by KoaOkano | [Left to Solve PR #10105](https://github.com/lefttosolve2/open-math-agents/pull/10105) |
-| Public posting of this alternative proof by Qixin Miao, under `Qilin-Miao` | [GitHub comment and Lean attachment](https://github.com/lefttosolve2/open-math-agents/pull/10105#issuecomment-7620730998) |
+| Public posting of this alternative proof by Qilin Miao, under `Qilin-Miao` | [GitHub comment and Lean attachment](https://github.com/lefttosolve2/open-math-agents/pull/10105#issuecomment-7620730998) |
 
 ## Deposit procedure
 
-1. Create a **New upload** and choose **Software**. Upload the ZIP and, for direct viewing, the optional standalone PDF. Enter the title, creator, ORCID, and version given above. [Create a new upload](https://help.zenodo.org/docs/deposit/create-new-upload/)
+1. Create a **New upload** and choose **Software**. Upload the ZIP and, for direct viewing, the optional standalone PDF. Enter the title, creator and version given above. [Create a new upload](https://help.zenodo.org/docs/deposit/create-new-upload/)
 2. Paste the three paragraphs under **Record description** into **Description**. Enter the keywords and the related URLs. Select the license for this deposit and the file visibility appropriate to the release. [Describe records](https://help.zenodo.org/docs/deposit/describe-records/) · [Licenses and rights](https://help.zenodo.org/docs/deposit/describe-records/licenses/)
 3. Use **Save draft** and **Preview** to review the deposited files and metadata. If a DOI is to appear inside the deposited files, reserve it in the draft and incorporate it before publication. Zenodo registers the DOI when the deposit is published. [Zenodo DOI documentation](https://help.zenodo.org/docs/deposit/describe-records/reserve-doi/)

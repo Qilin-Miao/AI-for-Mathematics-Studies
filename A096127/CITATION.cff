@@ -3,8 +3,7 @@ message: "Please cite this software and its mathematical note when using the for
 type: software
 title: "Sharp Bounds for Powers of n! Dividing (n^r)!"
 authors:
-  - given-names: Qixin
+  - given-names: Qilin
     family-names: Miao
-    orcid: "https://orcid.org/0009-0003-8664-632X"
 version: 1.0.0
 keywords: ["OEIS A096127", "factorial divisibility", "prime powers", "Lean 4", "Python"]
