@@ -1,6 +1,7 @@
 # AI for Mathematics
 
 **Qilin Miao** · [GitHub profile](https://github.com/Qilin-Miao)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25689679.svg)](https://doi.org/10.5281/zenodo.25689679)
 
 This collection presents AI-assisted proofs in elementary number theory. Each project includes a mathematical note, Lean 4 source, executable Python examples and local verification records.
 
