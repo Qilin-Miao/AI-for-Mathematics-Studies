@@ -28,3 +28,16 @@ For A156870 the [Mathlib-only formalization](A156870/proofs/A156870Mathlib.lean)
 ## Acknowledgments
 
 The mathematical notes identify the earlier results and their authors. OpenAI Codex assisted with the derivations, formalizations and computational checks.
+
+## Research archive
+
+The collection of nine mathematical studies, including Lean 4
+formalizations, Python implementations and verification records,
+is archived on Zenodo.
+
+**Miao, Q., & Miao, Q. (2026).**
+*AI for Mathematics — 9 Formal Proofs and Computational
+Experiments on Integer Sequences with Lean 4 and Python.*
+Zenodo.
+
+[https://doi.org/10.5281/zenodo.25689679](https://doi.org/10.5281/zenodo.25689679)
